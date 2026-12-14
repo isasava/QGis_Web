@@ -1,0 +1,1 @@
+var json_PointPemakaman_92 = {"type":"FeatureCollection","name":"PointPemakaman_92","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"Nama":"Pemakaman Sunan Papaq","Alamat":"Banjarparakan"},"geometry":{"type":"Point","coordinates":[109.16679774984847,-7.537984397768608]}}]}
