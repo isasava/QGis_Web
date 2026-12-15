@@ -35,7 +35,10 @@ var jsonSource_BuildingMenganti2_2 = new ol.source.Vector({
 jsonSource_BuildingMenganti2_2.addFeatures(features_BuildingMenganti2_2);
 var lyr_BuildingMenganti2_2 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_BuildingMenganti2_2, 
+                source:jsonSource_BuildingMenganti2_2,
+maxResolution:14.00223307613098,
+ minResolution:0.7001116538065492,
+
                 style: style_BuildingMenganti2_2,
                 popuplayertitle: 'Building Menganti 2',
                 interactive: true,
@@ -98,7 +101,10 @@ var jsonSource_BuildingPesawahan_6 = new ol.source.Vector({
 jsonSource_BuildingPesawahan_6.addFeatures(features_BuildingPesawahan_6);
 var lyr_BuildingPesawahan_6 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_BuildingPesawahan_6, 
+                source:jsonSource_BuildingPesawahan_6,
+maxResolution:14.00223307613098,
+ minResolution:0.28004466152261964,
+
                 style: style_BuildingPesawahan_6,
                 popuplayertitle: 'Building Pesawahan',
                 interactive: true,
@@ -161,7 +167,10 @@ var jsonSource_Building_10 = new ol.source.Vector({
 jsonSource_Building_10.addFeatures(features_Building_10);
 var lyr_Building_10 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_Building_10, 
+                source:jsonSource_Building_10,
+maxResolution:14.00223307613098,
+ minResolution:0.28004466152261964,
+
                 style: style_Building_10,
                 popuplayertitle: 'Building',
                 interactive: true,
@@ -254,7 +263,10 @@ var jsonSource_BangunanBanjarparakan2026_16 = new ol.source.Vector({
 jsonSource_BangunanBanjarparakan2026_16.addFeatures(features_BangunanBanjarparakan2026_16);
 var lyr_BangunanBanjarparakan2026_16 = new ol.layer.Vector({
                 declutter: false,
-                source:jsonSource_BangunanBanjarparakan2026_16, 
+                source:jsonSource_BangunanBanjarparakan2026_16,
+maxResolution:14.00223307613098,
+ minResolution:0.28004466152261964,
+
                 style: style_BangunanBanjarparakan2026_16,
                 popuplayertitle: 'Bangunan Banjarparakan (2026)',
                 interactive: true,
